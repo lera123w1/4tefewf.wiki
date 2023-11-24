@@ -1,2 +1,4 @@
-Welcome to the 4tefewf wiki!
-# _**Основной экран**_
+Проект медиаплеера "Хочу домой"
+[[play game]]
+[[menu]]
+[[lets go]]
