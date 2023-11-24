@@ -1,4 +1,4 @@
 Проект медиаплеера "Хочу домой"
-[play game]]
+[[play game]]
 [[menu]]
 [[lets go]]
